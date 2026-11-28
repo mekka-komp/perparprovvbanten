@@ -1,0 +1,15 @@
+{
+  "title": "PEPARPROV V BANTEN 2026",
+  "sementara": true,
+  "contingents": [
+    {"n": "Kota Tangerang Selatan", "g": 0, "s": 0, "b": 0},
+    {"n": "Kota Tangerang", "g": 0, "s": 0, "b": 0},
+    {"n": "Kabupaten Tangerang", "g": 0, "s": 0, "b": 0},
+    {"n": "Kota Serang", "g": 0, "s": 0, "b": 0},
+    {"n": "Kabupaten Serang", "g": 0, "s": 0, "b": 0},
+    {"n": "Kota Cilegon", "g": 0, "s": 0, "b": 0},
+    {"n": "Kabupaten Lebak", "g": 0, "s": 0, "b": 0},
+    {"n": "Kabupaten Pandeglang", "g": 0, "s": 0, "b": 0}
+  ],
+  "history": []
+}
